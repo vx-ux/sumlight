@@ -1,0 +1,348 @@
+{
+ "add": {
+  "s0": {
+   "n": 1200,
+   "right": 100,
+   "wrong": 0,
+   "fine": 0
+  },
+  "s10": {
+   "n": 1200,
+   "right": 91.8,
+   "wrong": 0,
+   "fine": 0
+  },
+  "s20": {
+   "n": 1200,
+   "right": 69.2,
+   "wrong": 0,
+   "fine": 0
+  },
+  "h70": {
+   "n": 1200,
+   "right": 71.9,
+   "wrong": 0,
+   "fine": 7.1
+  },
+  "unknown": {
+   "n": 1200,
+   "ours": 0,
+   "closest": 1.8
+  },
+  "again": {
+   "n": 1200,
+   "gone": 97.5,
+   "keptStill": 93.4,
+   "keptGone": 0
+  },
+  "fineOK": {
+   "n": 1200,
+   "ok": 100
+  }
+ },
+ "sub": {
+  "s0": {
+   "n": 1200,
+   "right": 100,
+   "wrong": 0,
+   "fine": 0
+  },
+  "s10": {
+   "n": 1200,
+   "right": 86.8,
+   "wrong": 0,
+   "fine": 0
+  },
+  "s20": {
+   "n": 1200,
+   "right": 59.5,
+   "wrong": 0,
+   "fine": 0.1
+  },
+  "h70": {
+   "n": 1200,
+   "right": 56.5,
+   "wrong": 2.6,
+   "fine": 11.1
+  },
+  "unknown": {
+   "n": 1200,
+   "ours": 8.5,
+   "closest": 61.7
+  },
+  "again": {
+   "n": 1200,
+   "gone": 97.4,
+   "keptStill": 87.3,
+   "keptGone": 0
+  },
+  "fineOK": {
+   "n": 1200,
+   "ok": 100
+  }
+ },
+ "mul": {
+  "s0": {
+   "n": 1200,
+   "right": 100,
+   "wrong": 0,
+   "fine": 0
+  },
+  "s10": {
+   "n": 1200,
+   "right": 97.9,
+   "wrong": 0,
+   "fine": 0
+  },
+  "s20": {
+   "n": 1200,
+   "right": 85.8,
+   "wrong": 0,
+   "fine": 0
+  },
+  "h70": {
+   "n": 1200,
+   "right": 60,
+   "wrong": 0,
+   "fine": 0.1
+  },
+  "unknown": {
+   "n": 1200,
+   "ours": 0,
+   "closest": 2
+  },
+  "again": {
+   "n": 1200,
+   "gone": 97.8,
+   "keptStill": 98.8,
+   "keptGone": 0
+  },
+  "fineOK": {
+   "n": 1200,
+   "ok": 100
+  }
+ },
+ "cfrac": {
+  "s0": {
+   "n": 1200,
+   "right": 100,
+   "wrong": 0,
+   "fine": 0
+  },
+  "s10": {
+   "n": 1200,
+   "right": 81.9,
+   "wrong": 2.6,
+   "fine": 0.3
+  },
+  "s20": {
+   "n": 1200,
+   "right": 53.8,
+   "wrong": 4.8,
+   "fine": 2.2
+  },
+  "h70": {
+   "n": 1200,
+   "right": 54,
+   "wrong": 5.3,
+   "fine": 13.9
+  },
+  "unknown": {
+   "n": 1200,
+   "ours": 28.9,
+   "closest": 90.7
+  },
+  "again": {
+   "n": 1200,
+   "gone": 98.3,
+   "keptStill": 83.7,
+   "keptGone": 0
+  },
+  "fineOK": {
+   "n": 1200,
+   "ok": 99.8
+  }
+ },
+ "frac": {
+  "s0": {
+   "n": 1200,
+   "right": 100,
+   "wrong": 0,
+   "fine": 0
+  },
+  "s10": {
+   "n": 1200,
+   "right": 98.1,
+   "wrong": 0,
+   "fine": 0
+  },
+  "s20": {
+   "n": 1200,
+   "right": 89.4,
+   "wrong": 0,
+   "fine": 0
+  },
+  "h70": {
+   "n": 1200,
+   "right": 60.3,
+   "wrong": 0,
+   "fine": 0
+  },
+  "unknown": {
+   "n": 1200,
+   "ours": 0,
+   "closest": 12.8
+  },
+  "again": {
+   "n": 1200,
+   "gone": 97.9,
+   "keptStill": 98.8,
+   "keptGone": 0
+  },
+  "fineOK": {
+   "n": 1200,
+   "ok": 100
+  }
+ },
+ "dec": {
+  "s0": {
+   "n": 1200,
+   "right": 100,
+   "wrong": 0,
+   "fine": 0
+  },
+  "s10": {
+   "n": 1200,
+   "right": 88.3,
+   "wrong": 0.3,
+   "fine": 0.2
+  },
+  "s20": {
+   "n": 1200,
+   "right": 62.4,
+   "wrong": 1.6,
+   "fine": 0.6
+  },
+  "h70": {
+   "n": 1200,
+   "right": 57.8,
+   "wrong": 3.3,
+   "fine": 13.5
+  },
+  "unknown": {
+   "n": 1200,
+   "ours": 0.3,
+   "closest": 45.3
+  },
+  "again": {
+   "n": 1200,
+   "gone": 98.3,
+   "keptStill": 90.5,
+   "keptGone": 0.3
+  },
+  "fineOK": {
+   "n": 1200,
+   "ok": 99.6
+  }
+ },
+ "all": {
+  "s0": {
+   "n": 7200,
+   "right": 100,
+   "wrong": 0,
+   "fine": 0
+  },
+  "s10": {
+   "n": 7200,
+   "right": 90.8,
+   "wrong": 0.5,
+   "fine": 0.1
+  },
+  "s20": {
+   "n": 7200,
+   "right": 70,
+   "wrong": 1.1,
+   "fine": 0.5
+  },
+  "h70": {
+   "n": 7200,
+   "right": 60.1,
+   "wrong": 1.8,
+   "fine": 7.6
+  },
+  "unknown": {
+   "n": 7200,
+   "ours": 6.3,
+   "closest": 35.7
+  },
+  "again": {
+   "n": 7200,
+   "gone": 97.9,
+   "keptStill": 92.1,
+   "keptGone": 0
+  },
+  "fineOK": {
+   "n": 7200,
+   "ok": 99.9
+  }
+ },
+ "rules": 50,
+ "read": {
+  "pages": 600,
+  "found": 100,
+  "answers": 97.8,
+  "sure": 95.7,
+  "sureWrong": 0.6,
+  "verdict": 99.3
+ },
+ "photos": {
+  "right": 29,
+  "of": 30,
+  "check": 4
+ },
+ "hard": {
+  "pages": 600,
+  "found": 99.8,
+  "answers": 97.1,
+  "sure": 95,
+  "sureWrong": 0.6,
+  "verdict": 98.3
+ },
+ "random": {
+  "n": 7200,
+  "ours": 90.6,
+  "random": 68.3,
+  "oursWrong": 1,
+  "randomWrong": 7.9
+ },
+ "real": {
+  "children": 1053,
+  "tests": 3893,
+  "named": 66.9,
+  "correct": 16.6,
+  "answers": 62386,
+  "hit": 95.8,
+  "score": 60.8,
+  "common": 68.4,
+  "bestSingle": 68.4,
+  "closest": 69.3,
+  "across": [
+   63.7,
+   56.7,
+   47.4,
+   22.5
+  ],
+  "others": [
+   37.2,
+   21.8,
+   18.7,
+   8.6
+  ],
+  "next": {
+   "same": 43,
+   "other": 28,
+   "correct": 18.1,
+   "unsure": 10.9
+  }
+ }
+}
