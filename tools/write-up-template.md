@@ -30,13 +30,13 @@ So a teacher needs three things: the idea behind the crosses for a whole class, 
 ![The class map, grouped by idea](3-class-by-idea.png)
 
 ## Try it in two minutes
-[Open Sumlight](https://claude.ai/artifact/Npa5kmY1HcWrhVV6Urrm8X). Nothing to install, no sign-up and no AI service that can fail while you try it. The class is made up.
+[Open Sumlight](https://vx-ux.github.io/sumlight/). Nothing to install, no sign-up and no AI service that can fail while you try it. The class is made up. Each link opens that step already loaded.
 
-1. **Read a photo**, then "Use a sample photo". It reads ten handwritten answers and asks you about the one it isn't sure of.
-2. **Class map**, then "By idea". Tap Bilal, type any question, and see what he would probably write.
-3. Scroll down to the red lesson, then open **Golu's sheet**.
-4. **Check again**. See who let go of their rule four weeks later, and who didn't.
-5. **Evidence**. Every dot is one answer by a real child. Point at an orange one to see a prediction we got wrong.
+1. [Read a sample photo](https://vx-ux.github.io/sumlight/#sample). It reads ten handwritten answers and asks you about the one it isn't sure of.
+2. [See the class by idea](https://vx-ux.github.io/sumlight/#idea). Tap Bilal, type any question, and see what he would probably write.
+3. Scroll down to the red lesson, then open [Golu's sheet](https://vx-ux.github.io/sumlight/#golu).
+4. [Check again](https://vx-ux.github.io/sumlight/#again). See who let go of their rule four weeks later, and who didn't.
+5. [Evidence](https://vx-ux.github.io/sumlight/#evidence). Every dot is one answer by a real child. Point at an orange one to see a prediction we got wrong.
 
 ## What it does
 1. **Print.** Ten questions in any of six topics: adding, taking away, multiplying, comparing fractions, adding fractions and decimals.
@@ -92,7 +92,7 @@ These children did the study's own test, not our sheets, and we worked from type
 
 ![Every dot is one test result, including the ones we got wrong](7-evidence.png)
 
-**Check it yourself.** The source has every figure in one file, `results.json`, and its README lists the command that repeats each test. The page's own tests run with one command too.
+**Check it yourself.** The [code](https://github.com/vx-ux/sumlight) has every figure in one file, `results.json`, and its README lists the command that repeats each test. The page's own tests run with one command too.
 
 ## What we don't know yet
 - **No child has used Sumlight.** We have tested it on real children's answers in one topic, comparing fractions. The other five rest on simulated children, who follow our own rules.
